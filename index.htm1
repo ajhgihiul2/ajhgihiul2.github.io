@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial‑scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        body{font‑family:Arial,sans‑-serif;text‑align:center;margin‑top:80px;background:#f8f9fa;}
+        .box{background:white;padding:30px;border‑radius:12px;box‑shadow:0 2px 8px #ddd;display:inline‑block;}
+        a{padding:12px 24px;background:#405de6;color:white;text‑decoration:none;border‑radius:8px;display:inline‑block;margin‑top:15px;}
+    </style>
+</head>
+<body>
+<div class="box">
+    <h2>My Official Page</h2>
+    <p>Click the button below to view more</p>
+    <!-- 将下面引号内的地址替换成你最终要跳转的网址 -->
+    <a href="https://www.leijiao.xyz">View More</a>
+</div>
+</body>
+</html>
